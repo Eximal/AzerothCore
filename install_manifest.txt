@@ -1,0 +1,4 @@
+C:/Program Files/AzerothCore/configs/authserver.conf.dist
+C:/Program Files/AzerothCore/authserver.exe
+C:/Program Files/AzerothCore/configs/worldserver.conf.dist
+C:/Program Files/AzerothCore/worldserver.exe

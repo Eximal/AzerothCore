@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\server\shared\SharedDefines.cpp" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\server\shared\enuminfo_SharedDefines.cpp" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\server\shared\DataStores\DBCDatabaseLoader.cpp">
+      <Filter>DataStores</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\server\shared\DataStores\DBCStore.cpp">
+      <Filter>DataStores</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\server\shared\Packets\ByteBuffer.cpp">
+      <Filter>Packets</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\server\shared\Realms\Realm.cpp">
+      <Filter>Realms</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\server\shared\Realms\RealmList.cpp">
+      <Filter>Realms</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\server\shared\Secrets\SecretMgr.cpp">
+      <Filter>Secrets</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\shared\SharedDefines.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\shared\DataStores\DBCDatabaseLoader.h">
+      <Filter>DataStores</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\shared\DataStores\DBCEnums.h">
+      <Filter>DataStores</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\shared\DataStores\DBCStorageIterator.h">
+      <Filter>DataStores</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\shared\DataStores\DBCStore.h">
+      <Filter>DataStores</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\shared\DataStores\DBCStructure.h">
+      <Filter>DataStores</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\shared\DataStores\DBCfmt.h">
+      <Filter>DataStores</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\shared\Network\AsyncAcceptor.h">
+      <Filter>Network</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\shared\Network\NetworkThread.h">
+      <Filter>Network</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\shared\Network\Socket.h">
+      <Filter>Network</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\shared\Network\SocketMgr.h">
+      <Filter>Network</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\shared\Packets\ByteBuffer.h">
+      <Filter>Packets</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\shared\Realms\Realm.h">
+      <Filter>Realms</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\shared\Realms\RealmList.h">
+      <Filter>Realms</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\shared\Secrets\SecretMgr.h">
+      <Filter>Secrets</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\AzerothCore\azerothcore\src\server\shared\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="DataStores">
+      <UniqueIdentifier>{8484E971-94D3-3887-B844-B57EBDA56A4B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Network">
+      <UniqueIdentifier>{1E6C5544-B553-33BA-81F2-94B93983BA4C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Packets">
+      <UniqueIdentifier>{B72BE204-F904-3B5C-B2CE-7B4B92C27341}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Realms">
+      <UniqueIdentifier>{D585C257-1505-3A27-9341-73D3690FF662}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Secrets">
+      <UniqueIdentifier>{5E931162-A062-329F-B58D-39A251221C4E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

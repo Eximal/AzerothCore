@@ -1,0 +1,255 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ResolveNugetPackages>false</ResolveNugetPackages>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{62340AC7-B430-309B-952E-CC1103F1F2CE}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>ALL_BUILD</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\AzerothCore\azerothcore\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/AzerothCore/azerothcore/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/AzerothCore/azerothcore -BC:/AzerothCore/build --check-stamp-file C:/AzerothCore/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\AzerothCore\azerothcore\conf\dist\config.cmake;C:\AzerothCore\azerothcore\deps\acore\cmake-utils\utils.cmake;C:\AzerothCore\azerothcore\src\cmake\ac_macros.cmake;C:\AzerothCore\azerothcore\src\cmake\compiler\msvc\settings.cmake;C:\AzerothCore\azerothcore\src\cmake\genrev.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\AutoCollect.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\CheckPlatform.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigInstall.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigureApplications.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigureBaseTargets.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigureModules.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigureScripts.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigureTools.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\EnsureVersion.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\FindGit.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\FindMySQL.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\FindPCHSupport.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\GroupSources.cmake;C:\AzerothCore\azerothcore\src\cmake\platform\after_platform.cmake;C:\AzerothCore\azerothcore\src\cmake\platform\settings.cmake;C:\AzerothCore\azerothcore\src\cmake\platform\win\settings.cmake;C:\AzerothCore\azerothcore\src\cmake\showoptions.cmake;C:\AzerothCore\build\CMakeFiles\4.4.3\CMakeCCompiler.cmake;C:\AzerothCore\build\CMakeFiles\4.4.3\CMakeCXXCompiler.cmake;C:\AzerothCore\build\CMakeFiles\4.4.3\CMakeRCCompiler.cmake;C:\AzerothCore\build\CMakeFiles\4.4.3\CMakeSystem.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCXXSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCommon.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\AzerothCore\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/AzerothCore/azerothcore/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/AzerothCore/azerothcore -BC:/AzerothCore/build --check-stamp-file C:/AzerothCore/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\AzerothCore\azerothcore\conf\dist\config.cmake;C:\AzerothCore\azerothcore\deps\acore\cmake-utils\utils.cmake;C:\AzerothCore\azerothcore\src\cmake\ac_macros.cmake;C:\AzerothCore\azerothcore\src\cmake\compiler\msvc\settings.cmake;C:\AzerothCore\azerothcore\src\cmake\genrev.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\AutoCollect.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\CheckPlatform.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigInstall.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigureApplications.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigureBaseTargets.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigureModules.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigureScripts.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigureTools.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\EnsureVersion.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\FindGit.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\FindMySQL.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\FindPCHSupport.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\GroupSources.cmake;C:\AzerothCore\azerothcore\src\cmake\platform\after_platform.cmake;C:\AzerothCore\azerothcore\src\cmake\platform\settings.cmake;C:\AzerothCore\azerothcore\src\cmake\platform\win\settings.cmake;C:\AzerothCore\azerothcore\src\cmake\showoptions.cmake;C:\AzerothCore\build\CMakeFiles\4.4.3\CMakeCCompiler.cmake;C:\AzerothCore\build\CMakeFiles\4.4.3\CMakeCXXCompiler.cmake;C:\AzerothCore\build\CMakeFiles\4.4.3\CMakeRCCompiler.cmake;C:\AzerothCore\build\CMakeFiles\4.4.3\CMakeSystem.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCXXSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCommon.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\AzerothCore\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/AzerothCore/azerothcore/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/AzerothCore/azerothcore -BC:/AzerothCore/build --check-stamp-file C:/AzerothCore/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\AzerothCore\azerothcore\conf\dist\config.cmake;C:\AzerothCore\azerothcore\deps\acore\cmake-utils\utils.cmake;C:\AzerothCore\azerothcore\src\cmake\ac_macros.cmake;C:\AzerothCore\azerothcore\src\cmake\compiler\msvc\settings.cmake;C:\AzerothCore\azerothcore\src\cmake\genrev.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\AutoCollect.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\CheckPlatform.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigInstall.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigureApplications.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigureBaseTargets.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigureModules.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigureScripts.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigureTools.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\EnsureVersion.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\FindGit.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\FindMySQL.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\FindPCHSupport.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\GroupSources.cmake;C:\AzerothCore\azerothcore\src\cmake\platform\after_platform.cmake;C:\AzerothCore\azerothcore\src\cmake\platform\settings.cmake;C:\AzerothCore\azerothcore\src\cmake\platform\win\settings.cmake;C:\AzerothCore\azerothcore\src\cmake\showoptions.cmake;C:\AzerothCore\build\CMakeFiles\4.4.3\CMakeCCompiler.cmake;C:\AzerothCore\build\CMakeFiles\4.4.3\CMakeCXXCompiler.cmake;C:\AzerothCore\build\CMakeFiles\4.4.3\CMakeRCCompiler.cmake;C:\AzerothCore\build\CMakeFiles\4.4.3\CMakeSystem.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCXXSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCommon.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\AzerothCore\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/AzerothCore/azerothcore/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/AzerothCore/azerothcore -BC:/AzerothCore/build --check-stamp-file C:/AzerothCore/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\AzerothCore\azerothcore\conf\dist\config.cmake;C:\AzerothCore\azerothcore\deps\acore\cmake-utils\utils.cmake;C:\AzerothCore\azerothcore\src\cmake\ac_macros.cmake;C:\AzerothCore\azerothcore\src\cmake\compiler\msvc\settings.cmake;C:\AzerothCore\azerothcore\src\cmake\genrev.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\AutoCollect.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\CheckPlatform.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigInstall.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigureApplications.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigureBaseTargets.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigureModules.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigureScripts.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\ConfigureTools.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\EnsureVersion.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\FindGit.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\FindMySQL.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\FindPCHSupport.cmake;C:\AzerothCore\azerothcore\src\cmake\macros\GroupSources.cmake;C:\AzerothCore\azerothcore\src\cmake\platform\after_platform.cmake;C:\AzerothCore\azerothcore\src\cmake\platform\settings.cmake;C:\AzerothCore\azerothcore\src\cmake\platform\win\settings.cmake;C:\AzerothCore\azerothcore\src\cmake\showoptions.cmake;C:\AzerothCore\build\CMakeFiles\4.4.3\CMakeCCompiler.cmake;C:\AzerothCore\build\CMakeFiles\4.4.3\CMakeCXXCompiler.cmake;C:\AzerothCore\build\CMakeFiles\4.4.3\CMakeRCCompiler.cmake;C:\AzerothCore\build\CMakeFiles\4.4.3\CMakeSystem.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCXXSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCommon.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\AzerothCore\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\AzerothCore\build\ZERO_CHECK.vcxproj">
+      <Project>{0AB04E30-9EF8-3791-A6EB-4D4C79DC66C4}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\deps\recastnavigation\Detour\Detour.vcxproj">
+      <Project>{2110CFFB-1F27-390B-A5C5-BFFA8561B838}</Project>
+      <Name>Detour</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\deps\recastnavigation\Recast\Recast.vcxproj">
+      <Project>{DC6AB7BD-F899-345B-812A-87C88722D9D2}</Project>
+      <Name>Recast</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\deps\argon2\argon2.vcxproj">
+      <Project>{CD03C03E-D1D0-317F-AD22-F9AFC7DFAD3C}</Project>
+      <Name>argon2</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\src\server\apps\authserver.vcxproj">
+      <Project>{8B1A6D7D-B444-3374-8B29-5C3509428776}</Project>
+      <Name>authserver</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\src\common\common.vcxproj">
+      <Project>{82ECB0F8-EE73-39D2-92E1-2C388AE6593E}</Project>
+      <Name>common</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\src\server\database\database.vcxproj">
+      <Project>{7D426DFA-F60A-34D2-89AE-FFE61AACEBDF}</Project>
+      <Name>database</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\deps\fmt\fmt.vcxproj">
+      <Project>{8CADC964-3CEB-35EC-8582-6433AFF2BD81}</Project>
+      <Name>fmt</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\deps\g3dlite\g3dlib.vcxproj">
+      <Project>{8E8EA2F7-EF13-3405-81FD-2D80259C1C2D}</Project>
+      <Name>g3dlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\src\server\game\game.vcxproj">
+      <Project>{1EDE4A42-2BBF-37CB-96F8-41FA31EE0B8A}</Project>
+      <Name>game</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\deps\gsoap\gsoap.vcxproj">
+      <Project>{05BBE24E-1DE3-32A3-A54B-CA6572B64A34}</Project>
+      <Name>gsoap</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\deps\libsidecar\libsidecar.vcxproj">
+      <Project>{1A6BB78D-263C-33DA-8F81-6AA642C853A4}</Project>
+      <Name>libsidecar</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\modules\modules.vcxproj">
+      <Project>{679C8A87-9016-3F43-AC47-28148AB9CD80}</Project>
+      <Name>modules</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\src\genrev\revision.h.vcxproj">
+      <Project>{8A065838-2971-36DF-9AE9-BE219A79E1E0}</Project>
+      <Name>revision.h</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\src\server\scripts\scripts.vcxproj">
+      <Project>{118918A8-FFED-39FC-B248-55DE59E95B4B}</Project>
+      <Name>scripts</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\deps\SFMT\sfmt.vcxproj">
+      <Project>{A12CC7BE-A8BE-326A-A3A2-05F056976A8F}</Project>
+      <Name>sfmt</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\src\server\shared\shared.vcxproj">
+      <Project>{B274C5C4-2064-3CA4-A4E0-A63759C07232}</Project>
+      <Name>shared</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\src\server\apps\worldserver.vcxproj">
+      <Project>{8421738C-36F9-32B7-B62C-A7AF65BF1722}</Project>
+      <Name>worldserver</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\deps\zlib\zlib.vcxproj">
+      <Project>{14A2558B-042D-30F2-B670-8E0285172ABD}</Project>
+      <Name>zlib</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,595 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{8B1A6D7D-B444-3374-8B29-5C3509428776}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>authserver</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\AzerothCore\build\bin\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">authserver.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">authserver</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\AzerothCore\build\bin\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">authserver.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">authserver</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\AzerothCore\build\bin\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">authserver.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">authserver</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\AzerothCore\build\bin\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">authserver.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">authserver</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\AzerothCore\azerothcore\src\server\apps;C:\AzerothCore\azerothcore\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\apps\authserver\Authentication;C:\AzerothCore\azerothcore\src\server\apps\authserver\Server;C:\AzerothCore\build\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\shared;C:\AzerothCore\azerothcore\src\server\shared\DataStores;C:\AzerothCore\azerothcore\src\server\shared\Network;C:\AzerothCore\azerothcore\src\server\shared\Packets;C:\AzerothCore\azerothcore\src\server\shared\Realms;C:\AzerothCore\azerothcore\src\server\shared\Secrets;C:\AzerothCore\azerothcore\src\server\database;C:\AzerothCore\azerothcore\src\server\database\Database;C:\AzerothCore\azerothcore\src\server\database\Database\Implementation;C:\AzerothCore\azerothcore\src\server\database\Logging;C:\AzerothCore\azerothcore\src\server\database\Updater;C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Program Files (x86)/OpenSSL-Win64/include" /bigobj /utf-8 /w34100 /w34101 /w34189 /w34389</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4351;4091;4996;4985;4244;4267;4619;4512</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>C:/AzerothCore/build/src/server/apps/authserver.dir/Debug//cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatSpecificWarningsAsErrors>4263;4264</TreatSpecificWarningsAsErrors>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <UseStandardPreprocessor>true</UseStandardPreprocessor>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;_CONF_DIR="C:/Program Files/AzerothCore";ENABLE_VMAP_CHECKS;AC_BUILD_TYPE="Debug";AC_BUILD_HAS_DEBUG_INFO=1;_WIN64;_CRT_SECURE_CPP_OVERLOAD_STANDARD_NAMES;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;__STDC_LIMIT_MACROS;NOMINMAX;BOOST_DATE_TIME_NO_LIB;BOOST_REGEX_NO_LIB;BOOST_CHRONO_NO_LIB;BOOST_SERIALIZATION_NO_LIB;BOOST_CONFIG_SUPPRESS_OUTDATED_MESSAGE;BOOST_ASIO_NO_DEPRECATED;BOOST_SYSTEM_USE_UTF8;BOOST_BIND_NO_PLACEHOLDERS;SFMT_MEXP=19937;HAVE_SSE2;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;_CONF_DIR=\"C:/Program Files/AzerothCore\";ENABLE_VMAP_CHECKS;AC_BUILD_TYPE=\"Debug\";AC_BUILD_HAS_DEBUG_INFO=1;_WIN64;_CRT_SECURE_CPP_OVERLOAD_STANDARD_NAMES;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;__STDC_LIMIT_MACROS;NOMINMAX;BOOST_DATE_TIME_NO_LIB;BOOST_REGEX_NO_LIB;BOOST_CHRONO_NO_LIB;BOOST_SERIALIZATION_NO_LIB;BOOST_CONFIG_SUPPRESS_OUTDATED_MESSAGE;BOOST_ASIO_NO_DEPRECATED;BOOST_SYSTEM_USE_UTF8;BOOST_BIND_NO_PLACEHOLDERS;SFMT_MEXP=19937;HAVE_SSE2;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\AzerothCore\azerothcore\src\server\apps;C:\AzerothCore\azerothcore\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\apps\authserver\Authentication;C:\AzerothCore\azerothcore\src\server\apps\authserver\Server;C:\AzerothCore\build\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\shared;C:\AzerothCore\azerothcore\src\server\shared\DataStores;C:\AzerothCore\azerothcore\src\server\shared\Network;C:\AzerothCore\azerothcore\src\server\shared\Packets;C:\AzerothCore\azerothcore\src\server\shared\Realms;C:\AzerothCore\azerothcore\src\server\shared\Secrets;C:\AzerothCore\azerothcore\src\server\database;C:\AzerothCore\azerothcore\src\server\database\Database;C:\AzerothCore\azerothcore\src\server\database\Database\Implementation;C:\AzerothCore\azerothcore\src\server\database\Logging;C:\AzerothCore\azerothcore\src\server\database\Updater;C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;C:\Program Files (x86)\OpenSSL-Win64\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\AzerothCore\azerothcore\src\server\apps;C:\AzerothCore\azerothcore\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\apps\authserver\Authentication;C:\AzerothCore\azerothcore\src\server\apps\authserver\Server;C:\AzerothCore\build\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\shared;C:\AzerothCore\azerothcore\src\server\shared\DataStores;C:\AzerothCore\azerothcore\src\server\shared\Network;C:\AzerothCore\azerothcore\src\server\shared\Packets;C:\AzerothCore\azerothcore\src\server\shared\Realms;C:\AzerothCore\azerothcore\src\server\shared\Secrets;C:\AzerothCore\azerothcore\src\server\database;C:\AzerothCore\azerothcore\src\server\database\Database;C:\AzerothCore\azerothcore\src\server\database\Database\Implementation;C:\AzerothCore\azerothcore\src\server\database\Logging;C:\AzerothCore\azerothcore\src\server\database\Updater;C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;C:\Program Files (x86)\OpenSSL-Win64\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message>	</Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/AzerothCore/build/bin/$(ConfigurationName)/configs
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy C:/AzerothCore/azerothcore/src/server/apps/authserver/authserver.conf.dist C:/AzerothCore/build/bin/$(ConfigurationName)/configs
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>..\shared\Debug\shared.lib;..\database\Debug\database.lib;C:\Program Files\MySQL\MySQL Server 8.0\lib\libmysql.lib;..\..\common\Debug\common.lib;C:\local\boost_1_81_0\lib64-msvc-14.3\libboost_filesystem-vc143-mt-gd-x64-1_81.lib;C:\local\boost_1_81_0\lib64-msvc-14.3\libboost_program_options-vc143-mt-gd-x64-1_81.lib;C:\local\boost_1_81_0\lib64-msvc-14.3\libboost_iostreams-vc143-mt-gd-x64-1_81.lib;C:\local\boost_1_81_0\lib64-msvc-14.3\libboost_regex-vc143-mt-gd-x64-1_81.lib;..\..\..\deps\argon2\Debug\argon2.lib;..\..\..\deps\SFMT\Debug\sfmt.lib;C:\Program Files (x86)\OpenSSL-Win64\lib\VC\x64\MDd\libssl.lib;C:\Program Files (x86)\OpenSSL-Win64\lib\VC\x64\MDd\libcrypto.lib;..\..\..\deps\fmt\Debug\fmt.lib;..\..\..\deps\g3dlite\Debug\g3dlib.lib;..\..\..\deps\recastnavigation\Detour\Debug\Detour.lib;..\..\..\deps\zlib\Debug\zlib.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/AzerothCore/build/src/server/apps/Debug/authserver.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/AzerothCore/build/bin/Debug/authserver.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\AzerothCore\azerothcore\src\server\apps;C:\AzerothCore\azerothcore\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\apps\authserver\Authentication;C:\AzerothCore\azerothcore\src\server\apps\authserver\Server;C:\AzerothCore\build\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\shared;C:\AzerothCore\azerothcore\src\server\shared\DataStores;C:\AzerothCore\azerothcore\src\server\shared\Network;C:\AzerothCore\azerothcore\src\server\shared\Packets;C:\AzerothCore\azerothcore\src\server\shared\Realms;C:\AzerothCore\azerothcore\src\server\shared\Secrets;C:\AzerothCore\azerothcore\src\server\database;C:\AzerothCore\azerothcore\src\server\database\Database;C:\AzerothCore\azerothcore\src\server\database\Database\Implementation;C:\AzerothCore\azerothcore\src\server\database\Logging;C:\AzerothCore\azerothcore\src\server\database\Updater;C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Program Files (x86)/OpenSSL-Win64/include" /utf-8 /w34100 /w34101 /w34189 /w34389</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DisableSpecificWarnings>4351;4091;4996;4985;4244;4267;4619;4512</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>C:/AzerothCore/build/src/server/apps/authserver.dir/Release//cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatSpecificWarningsAsErrors>4263;4264</TreatSpecificWarningsAsErrors>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <UseStandardPreprocessor>true</UseStandardPreprocessor>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CONF_DIR="C:/Program Files/AzerothCore";ENABLE_VMAP_CHECKS;AC_BUILD_TYPE="Release";AC_BUILD_HAS_DEBUG_INFO=0;_WIN64;_CRT_SECURE_CPP_OVERLOAD_STANDARD_NAMES;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;__STDC_LIMIT_MACROS;NOMINMAX;BOOST_DATE_TIME_NO_LIB;BOOST_REGEX_NO_LIB;BOOST_CHRONO_NO_LIB;BOOST_SERIALIZATION_NO_LIB;BOOST_CONFIG_SUPPRESS_OUTDATED_MESSAGE;BOOST_ASIO_NO_DEPRECATED;BOOST_SYSTEM_USE_UTF8;BOOST_BIND_NO_PLACEHOLDERS;SFMT_MEXP=19937;HAVE_SSE2;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CONF_DIR=\"C:/Program Files/AzerothCore\";ENABLE_VMAP_CHECKS;AC_BUILD_TYPE=\"Release\";AC_BUILD_HAS_DEBUG_INFO=0;_WIN64;_CRT_SECURE_CPP_OVERLOAD_STANDARD_NAMES;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;__STDC_LIMIT_MACROS;NOMINMAX;BOOST_DATE_TIME_NO_LIB;BOOST_REGEX_NO_LIB;BOOST_CHRONO_NO_LIB;BOOST_SERIALIZATION_NO_LIB;BOOST_CONFIG_SUPPRESS_OUTDATED_MESSAGE;BOOST_ASIO_NO_DEPRECATED;BOOST_SYSTEM_USE_UTF8;BOOST_BIND_NO_PLACEHOLDERS;SFMT_MEXP=19937;HAVE_SSE2;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\AzerothCore\azerothcore\src\server\apps;C:\AzerothCore\azerothcore\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\apps\authserver\Authentication;C:\AzerothCore\azerothcore\src\server\apps\authserver\Server;C:\AzerothCore\build\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\shared;C:\AzerothCore\azerothcore\src\server\shared\DataStores;C:\AzerothCore\azerothcore\src\server\shared\Network;C:\AzerothCore\azerothcore\src\server\shared\Packets;C:\AzerothCore\azerothcore\src\server\shared\Realms;C:\AzerothCore\azerothcore\src\server\shared\Secrets;C:\AzerothCore\azerothcore\src\server\database;C:\AzerothCore\azerothcore\src\server\database\Database;C:\AzerothCore\azerothcore\src\server\database\Database\Implementation;C:\AzerothCore\azerothcore\src\server\database\Logging;C:\AzerothCore\azerothcore\src\server\database\Updater;C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;C:\Program Files (x86)\OpenSSL-Win64\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\AzerothCore\azerothcore\src\server\apps;C:\AzerothCore\azerothcore\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\apps\authserver\Authentication;C:\AzerothCore\azerothcore\src\server\apps\authserver\Server;C:\AzerothCore\build\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\shared;C:\AzerothCore\azerothcore\src\server\shared\DataStores;C:\AzerothCore\azerothcore\src\server\shared\Network;C:\AzerothCore\azerothcore\src\server\shared\Packets;C:\AzerothCore\azerothcore\src\server\shared\Realms;C:\AzerothCore\azerothcore\src\server\shared\Secrets;C:\AzerothCore\azerothcore\src\server\database;C:\AzerothCore\azerothcore\src\server\database\Database;C:\AzerothCore\azerothcore\src\server\database\Database\Implementation;C:\AzerothCore\azerothcore\src\server\database\Logging;C:\AzerothCore\azerothcore\src\server\database\Updater;C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;C:\Program Files (x86)\OpenSSL-Win64\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message>	</Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/AzerothCore/build/bin/$(ConfigurationName)/configs
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy C:/AzerothCore/azerothcore/src/server/apps/authserver/authserver.conf.dist C:/AzerothCore/build/bin/$(ConfigurationName)/configs
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>..\shared\Release\shared.lib;..\database\Release\database.lib;C:\Program Files\MySQL\MySQL Server 8.0\lib\libmysql.lib;..\..\common\Release\common.lib;C:\local\boost_1_81_0\lib64-msvc-14.3\libboost_filesystem-vc143-mt-x64-1_81.lib;C:\local\boost_1_81_0\lib64-msvc-14.3\libboost_program_options-vc143-mt-x64-1_81.lib;C:\local\boost_1_81_0\lib64-msvc-14.3\libboost_iostreams-vc143-mt-x64-1_81.lib;C:\local\boost_1_81_0\lib64-msvc-14.3\libboost_regex-vc143-mt-x64-1_81.lib;..\..\..\deps\argon2\Release\argon2.lib;..\..\..\deps\SFMT\Release\sfmt.lib;C:\Program Files (x86)\OpenSSL-Win64\lib\VC\x64\MD\libssl.lib;C:\Program Files (x86)\OpenSSL-Win64\lib\VC\x64\MD\libcrypto.lib;..\..\..\deps\fmt\Release\fmt.lib;..\..\..\deps\g3dlite\Release\g3dlib.lib;..\..\..\deps\recastnavigation\Detour\Release\Detour.lib;..\..\..\deps\zlib\Release\zlib.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/AzerothCore/build/src/server/apps/Release/authserver.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/AzerothCore/build/bin/Release/authserver.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\AzerothCore\azerothcore\src\server\apps;C:\AzerothCore\azerothcore\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\apps\authserver\Authentication;C:\AzerothCore\azerothcore\src\server\apps\authserver\Server;C:\AzerothCore\build\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\shared;C:\AzerothCore\azerothcore\src\server\shared\DataStores;C:\AzerothCore\azerothcore\src\server\shared\Network;C:\AzerothCore\azerothcore\src\server\shared\Packets;C:\AzerothCore\azerothcore\src\server\shared\Realms;C:\AzerothCore\azerothcore\src\server\shared\Secrets;C:\AzerothCore\azerothcore\src\server\database;C:\AzerothCore\azerothcore\src\server\database\Database;C:\AzerothCore\azerothcore\src\server\database\Database\Implementation;C:\AzerothCore\azerothcore\src\server\database\Logging;C:\AzerothCore\azerothcore\src\server\database\Updater;C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Program Files (x86)/OpenSSL-Win64/include" /utf-8 /w34100 /w34101 /w34189 /w34389</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DisableSpecificWarnings>4351;4091;4996;4985;4244;4267;4619;4512</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>C:/AzerothCore/build/src/server/apps/authserver.dir/MinSizeRel//cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatSpecificWarningsAsErrors>4263;4264</TreatSpecificWarningsAsErrors>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <UseStandardPreprocessor>true</UseStandardPreprocessor>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CONF_DIR="C:/Program Files/AzerothCore";ENABLE_VMAP_CHECKS;AC_BUILD_TYPE="MinSizeRel";AC_BUILD_HAS_DEBUG_INFO=0;_WIN64;_CRT_SECURE_CPP_OVERLOAD_STANDARD_NAMES;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;__STDC_LIMIT_MACROS;NOMINMAX;BOOST_DATE_TIME_NO_LIB;BOOST_REGEX_NO_LIB;BOOST_CHRONO_NO_LIB;BOOST_SERIALIZATION_NO_LIB;BOOST_CONFIG_SUPPRESS_OUTDATED_MESSAGE;BOOST_ASIO_NO_DEPRECATED;BOOST_SYSTEM_USE_UTF8;BOOST_BIND_NO_PLACEHOLDERS;SFMT_MEXP=19937;HAVE_SSE2;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CONF_DIR=\"C:/Program Files/AzerothCore\";ENABLE_VMAP_CHECKS;AC_BUILD_TYPE=\"MinSizeRel\";AC_BUILD_HAS_DEBUG_INFO=0;_WIN64;_CRT_SECURE_CPP_OVERLOAD_STANDARD_NAMES;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;__STDC_LIMIT_MACROS;NOMINMAX;BOOST_DATE_TIME_NO_LIB;BOOST_REGEX_NO_LIB;BOOST_CHRONO_NO_LIB;BOOST_SERIALIZATION_NO_LIB;BOOST_CONFIG_SUPPRESS_OUTDATED_MESSAGE;BOOST_ASIO_NO_DEPRECATED;BOOST_SYSTEM_USE_UTF8;BOOST_BIND_NO_PLACEHOLDERS;SFMT_MEXP=19937;HAVE_SSE2;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\AzerothCore\azerothcore\src\server\apps;C:\AzerothCore\azerothcore\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\apps\authserver\Authentication;C:\AzerothCore\azerothcore\src\server\apps\authserver\Server;C:\AzerothCore\build\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\shared;C:\AzerothCore\azerothcore\src\server\shared\DataStores;C:\AzerothCore\azerothcore\src\server\shared\Network;C:\AzerothCore\azerothcore\src\server\shared\Packets;C:\AzerothCore\azerothcore\src\server\shared\Realms;C:\AzerothCore\azerothcore\src\server\shared\Secrets;C:\AzerothCore\azerothcore\src\server\database;C:\AzerothCore\azerothcore\src\server\database\Database;C:\AzerothCore\azerothcore\src\server\database\Database\Implementation;C:\AzerothCore\azerothcore\src\server\database\Logging;C:\AzerothCore\azerothcore\src\server\database\Updater;C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;C:\Program Files (x86)\OpenSSL-Win64\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\AzerothCore\azerothcore\src\server\apps;C:\AzerothCore\azerothcore\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\apps\authserver\Authentication;C:\AzerothCore\azerothcore\src\server\apps\authserver\Server;C:\AzerothCore\build\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\shared;C:\AzerothCore\azerothcore\src\server\shared\DataStores;C:\AzerothCore\azerothcore\src\server\shared\Network;C:\AzerothCore\azerothcore\src\server\shared\Packets;C:\AzerothCore\azerothcore\src\server\shared\Realms;C:\AzerothCore\azerothcore\src\server\shared\Secrets;C:\AzerothCore\azerothcore\src\server\database;C:\AzerothCore\azerothcore\src\server\database\Database;C:\AzerothCore\azerothcore\src\server\database\Database\Implementation;C:\AzerothCore\azerothcore\src\server\database\Logging;C:\AzerothCore\azerothcore\src\server\database\Updater;C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;C:\Program Files (x86)\OpenSSL-Win64\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message>	</Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/AzerothCore/build/bin/$(ConfigurationName)/configs
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy C:/AzerothCore/azerothcore/src/server/apps/authserver/authserver.conf.dist C:/AzerothCore/build/bin/$(ConfigurationName)/configs
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>..\shared\MinSizeRel\shared.lib;..\database\MinSizeRel\database.lib;C:\Program Files\MySQL\MySQL Server 8.0\lib\libmysql.lib;..\..\common\MinSizeRel\common.lib;C:\local\boost_1_81_0\lib64-msvc-14.3\libboost_filesystem-vc143-mt-x64-1_81.lib;C:\local\boost_1_81_0\lib64-msvc-14.3\libboost_program_options-vc143-mt-x64-1_81.lib;C:\local\boost_1_81_0\lib64-msvc-14.3\libboost_iostreams-vc143-mt-x64-1_81.lib;C:\local\boost_1_81_0\lib64-msvc-14.3\libboost_regex-vc143-mt-x64-1_81.lib;..\..\..\deps\argon2\MinSizeRel\argon2.lib;..\..\..\deps\SFMT\MinSizeRel\sfmt.lib;C:\Program Files (x86)\OpenSSL-Win64\lib\VC\x64\MD\libssl.lib;C:\Program Files (x86)\OpenSSL-Win64\lib\VC\x64\MD\libcrypto.lib;..\..\..\deps\fmt\MinSizeRel\fmt.lib;..\..\..\deps\g3dlite\MinSizeRel\g3dlib.lib;..\..\..\deps\recastnavigation\Detour\MinSizeRel\Detour.lib;..\..\..\deps\zlib\MinSizeRel\zlib.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/AzerothCore/build/src/server/apps/MinSizeRel/authserver.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/AzerothCore/build/bin/MinSizeRel/authserver.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\AzerothCore\azerothcore\src\server\apps;C:\AzerothCore\azerothcore\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\apps\authserver\Authentication;C:\AzerothCore\azerothcore\src\server\apps\authserver\Server;C:\AzerothCore\build\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\shared;C:\AzerothCore\azerothcore\src\server\shared\DataStores;C:\AzerothCore\azerothcore\src\server\shared\Network;C:\AzerothCore\azerothcore\src\server\shared\Packets;C:\AzerothCore\azerothcore\src\server\shared\Realms;C:\AzerothCore\azerothcore\src\server\shared\Secrets;C:\AzerothCore\azerothcore\src\server\database;C:\AzerothCore\azerothcore\src\server\database\Database;C:\AzerothCore\azerothcore\src\server\database\Database\Implementation;C:\AzerothCore\azerothcore\src\server\database\Logging;C:\AzerothCore\azerothcore\src\server\database\Updater;C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Program Files (x86)/OpenSSL-Win64/include" /utf-8 /w34100 /w34101 /w34189 /w34389</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4351;4091;4996;4985;4244;4267;4619;4512</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>C:/AzerothCore/build/src/server/apps/authserver.dir/RelWithDebInfo//cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatSpecificWarningsAsErrors>4263;4264</TreatSpecificWarningsAsErrors>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <UseStandardPreprocessor>true</UseStandardPreprocessor>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CONF_DIR="C:/Program Files/AzerothCore";ENABLE_VMAP_CHECKS;AC_BUILD_TYPE="RelWithDebInfo";AC_BUILD_HAS_DEBUG_INFO=1;_WIN64;_CRT_SECURE_CPP_OVERLOAD_STANDARD_NAMES;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;__STDC_LIMIT_MACROS;NOMINMAX;BOOST_DATE_TIME_NO_LIB;BOOST_REGEX_NO_LIB;BOOST_CHRONO_NO_LIB;BOOST_SERIALIZATION_NO_LIB;BOOST_CONFIG_SUPPRESS_OUTDATED_MESSAGE;BOOST_ASIO_NO_DEPRECATED;BOOST_SYSTEM_USE_UTF8;BOOST_BIND_NO_PLACEHOLDERS;SFMT_MEXP=19937;HAVE_SSE2;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CONF_DIR=\"C:/Program Files/AzerothCore\";ENABLE_VMAP_CHECKS;AC_BUILD_TYPE=\"RelWithDebInfo\";AC_BUILD_HAS_DEBUG_INFO=1;_WIN64;_CRT_SECURE_CPP_OVERLOAD_STANDARD_NAMES;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;__STDC_LIMIT_MACROS;NOMINMAX;BOOST_DATE_TIME_NO_LIB;BOOST_REGEX_NO_LIB;BOOST_CHRONO_NO_LIB;BOOST_SERIALIZATION_NO_LIB;BOOST_CONFIG_SUPPRESS_OUTDATED_MESSAGE;BOOST_ASIO_NO_DEPRECATED;BOOST_SYSTEM_USE_UTF8;BOOST_BIND_NO_PLACEHOLDERS;SFMT_MEXP=19937;HAVE_SSE2;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\AzerothCore\azerothcore\src\server\apps;C:\AzerothCore\azerothcore\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\apps\authserver\Authentication;C:\AzerothCore\azerothcore\src\server\apps\authserver\Server;C:\AzerothCore\build\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\shared;C:\AzerothCore\azerothcore\src\server\shared\DataStores;C:\AzerothCore\azerothcore\src\server\shared\Network;C:\AzerothCore\azerothcore\src\server\shared\Packets;C:\AzerothCore\azerothcore\src\server\shared\Realms;C:\AzerothCore\azerothcore\src\server\shared\Secrets;C:\AzerothCore\azerothcore\src\server\database;C:\AzerothCore\azerothcore\src\server\database\Database;C:\AzerothCore\azerothcore\src\server\database\Database\Implementation;C:\AzerothCore\azerothcore\src\server\database\Logging;C:\AzerothCore\azerothcore\src\server\database\Updater;C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;C:\Program Files (x86)\OpenSSL-Win64\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\AzerothCore\azerothcore\src\server\apps;C:\AzerothCore\azerothcore\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\apps\authserver\Authentication;C:\AzerothCore\azerothcore\src\server\apps\authserver\Server;C:\AzerothCore\build\src\server\apps\authserver;C:\AzerothCore\azerothcore\src\server\shared;C:\AzerothCore\azerothcore\src\server\shared\DataStores;C:\AzerothCore\azerothcore\src\server\shared\Network;C:\AzerothCore\azerothcore\src\server\shared\Packets;C:\AzerothCore\azerothcore\src\server\shared\Realms;C:\AzerothCore\azerothcore\src\server\shared\Secrets;C:\AzerothCore\azerothcore\src\server\database;C:\AzerothCore\azerothcore\src\server\database\Database;C:\AzerothCore\azerothcore\src\server\database\Database\Implementation;C:\AzerothCore\azerothcore\src\server\database\Logging;C:\AzerothCore\azerothcore\src\server\database\Updater;C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;C:\Program Files (x86)\OpenSSL-Win64\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message>	</Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/AzerothCore/build/bin/$(ConfigurationName)/configs
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy C:/AzerothCore/azerothcore/src/server/apps/authserver/authserver.conf.dist C:/AzerothCore/build/bin/$(ConfigurationName)/configs
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>..\shared\RelWithDebInfo\shared.lib;..\database\RelWithDebInfo\database.lib;C:\Program Files\MySQL\MySQL Server 8.0\lib\libmysql.lib;..\..\common\RelWithDebInfo\common.lib;C:\local\boost_1_81_0\lib64-msvc-14.3\libboost_filesystem-vc143-mt-x64-1_81.lib;C:\local\boost_1_81_0\lib64-msvc-14.3\libboost_program_options-vc143-mt-x64-1_81.lib;C:\local\boost_1_81_0\lib64-msvc-14.3\libboost_iostreams-vc143-mt-x64-1_81.lib;C:\local\boost_1_81_0\lib64-msvc-14.3\libboost_regex-vc143-mt-x64-1_81.lib;..\..\..\deps\argon2\RelWithDebInfo\argon2.lib;..\..\..\deps\SFMT\RelWithDebInfo\sfmt.lib;C:\Program Files (x86)\OpenSSL-Win64\lib\VC\x64\MD\libssl.lib;C:\Program Files (x86)\OpenSSL-Win64\lib\VC\x64\MD\libcrypto.lib;..\..\..\deps\fmt\RelWithDebInfo\fmt.lib;..\..\..\deps\g3dlite\RelWithDebInfo\g3dlib.lib;..\..\..\deps\recastnavigation\Detour\RelWithDebInfo\Detour.lib;..\..\..\deps\zlib\RelWithDebInfo\zlib.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/AzerothCore/build/src/server/apps/RelWithDebInfo/authserver.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/AzerothCore/build/bin/RelWithDebInfo/authserver.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\AzerothCore\azerothcore\src\server\apps\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/AzerothCore/azerothcore/src/server/apps/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/AzerothCore/azerothcore -BC:/AzerothCore/build --check-stamp-file C:/AzerothCore/build/src/server/apps/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\AzerothCore\build\src\server\apps\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/AzerothCore/azerothcore/src/server/apps/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/AzerothCore/azerothcore -BC:/AzerothCore/build --check-stamp-file C:/AzerothCore/build/src/server/apps/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\AzerothCore\build\src\server\apps\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/AzerothCore/azerothcore/src/server/apps/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/AzerothCore/azerothcore -BC:/AzerothCore/build --check-stamp-file C:/AzerothCore/build/src/server/apps/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\AzerothCore\build\src\server\apps\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/AzerothCore/azerothcore/src/server/apps/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/AzerothCore/azerothcore -BC:/AzerothCore/build --check-stamp-file C:/AzerothCore/build/src/server/apps/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\AzerothCore\build\src\server\apps\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="C:\AzerothCore\build\src\server\apps\CMakeFiles\authserver.dir\cmake_pch.cxx">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/server/apps/authserver.dir/Debug//cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/server/apps/authserver.dir/Release//cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/server/apps/authserver.dir/MinSizeRel//cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/server/apps/authserver.dir/RelWithDebInfo//cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\server\apps\authserver\Main.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\apps\authserver\resource.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\server\apps\authserver\Authentication\AuthCodes.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\apps\authserver\Authentication\AuthCodes.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\server\apps\authserver\Server\AuthSession.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\apps\authserver\Server\AuthSession.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\apps\authserver\Server\AuthSocketMgr.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Debugging\WheatyExceptionReport.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/server/apps/CMakeFiles/authserver.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Debugging\WheatyExceptionReport.h" />
+    <ResourceCompile Include="C:\AzerothCore\azerothcore\src\server\apps\authserver\authserver.rc">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">NotUsing</PrecompiledHeader>
+    </ResourceCompile>
+    <ClInclude Include="C:\AzerothCore\build\src\server\apps\CMakeFiles\authserver.dir\Debug\cmake_pch.hxx" />
+    <ClInclude Include="C:\AzerothCore\build\src\server\apps\CMakeFiles\authserver.dir\Release\cmake_pch.hxx" />
+    <ClInclude Include="C:\AzerothCore\build\src\server\apps\CMakeFiles\authserver.dir\MinSizeRel\cmake_pch.hxx" />
+    <ClInclude Include="C:\AzerothCore\build\src\server\apps\CMakeFiles\authserver.dir\RelWithDebInfo\cmake_pch.hxx" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\AzerothCore\build\ZERO_CHECK.vcxproj">
+      <Project>{0AB04E30-9EF8-3791-A6EB-4D4C79DC66C4}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\deps\recastnavigation\Detour\Detour.vcxproj">
+      <Project>{2110CFFB-1F27-390B-A5C5-BFFA8561B838}</Project>
+      <Name>Detour</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\deps\argon2\argon2.vcxproj">
+      <Project>{CD03C03E-D1D0-317F-AD22-F9AFC7DFAD3C}</Project>
+      <Name>argon2</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\src\common\common.vcxproj">
+      <Project>{82ECB0F8-EE73-39D2-92E1-2C388AE6593E}</Project>
+      <Name>common</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\src\server\database\database.vcxproj">
+      <Project>{7D426DFA-F60A-34D2-89AE-FFE61AACEBDF}</Project>
+      <Name>database</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\deps\fmt\fmt.vcxproj">
+      <Project>{8CADC964-3CEB-35EC-8582-6433AFF2BD81}</Project>
+      <Name>fmt</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\deps\g3dlite\g3dlib.vcxproj">
+      <Project>{8E8EA2F7-EF13-3405-81FD-2D80259C1C2D}</Project>
+      <Name>g3dlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\src\genrev\revision.h.vcxproj">
+      <Project>{8A065838-2971-36DF-9AE9-BE219A79E1E0}</Project>
+      <Name>revision.h</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\deps\SFMT\sfmt.vcxproj">
+      <Project>{A12CC7BE-A8BE-326A-A3A2-05F056976A8F}</Project>
+      <Name>sfmt</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\src\server\shared\shared.vcxproj">
+      <Project>{B274C5C4-2064-3CA4-A4E0-A63759C07232}</Project>
+      <Name>shared</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\deps\zlib\zlib.vcxproj">
+      <Project>{14A2558B-042D-30F2-B670-8E0285172ABD}</Project>
+      <Name>zlib</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

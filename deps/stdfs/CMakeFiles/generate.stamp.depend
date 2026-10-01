@@ -1,0 +1,7 @@
+# CMake generation dependency list for this directory.
+C:/AzerothCore/azerothcore/deps/stdfs/CMakeLists.txt
+C:/AzerothCore/azerothcore/src/cmake/macros/FindFilesystem.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakePushCheckState.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CheckCXXSourceCompiles.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CheckIncludeFileCXX.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckCommon.cmake

@@ -1,0 +1,6 @@
+# CMake generation dependency list for this directory.
+C:/AzerothCore/azerothcore/deps/openssl/CMakeLists.txt
+C:/AzerothCore/azerothcore/src/cmake/macros/FindOpenSSL.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/FindPackageHandleStandardArgs.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/FindPackageMessage.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/SelectLibraryConfigurations.cmake

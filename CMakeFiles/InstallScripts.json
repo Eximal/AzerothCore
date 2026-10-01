@@ -1,0 +1,37 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/AzerothCore/build/cmake_install.cmake",
+		"C:/AzerothCore/build/deps/cmake_install.cmake",
+		"C:/AzerothCore/build/deps/SFMT/cmake_install.cmake",
+		"C:/AzerothCore/build/deps/argon2/cmake_install.cmake",
+		"C:/AzerothCore/build/deps/boost/cmake_install.cmake",
+		"C:/AzerothCore/build/deps/fmt/cmake_install.cmake",
+		"C:/AzerothCore/build/deps/jemalloc/cmake_install.cmake",
+		"C:/AzerothCore/build/deps/openssl/cmake_install.cmake",
+		"C:/AzerothCore/build/deps/stdfs/cmake_install.cmake",
+		"C:/AzerothCore/build/deps/threads/cmake_install.cmake",
+		"C:/AzerothCore/build/deps/utf8cpp/cmake_install.cmake",
+		"C:/AzerothCore/build/deps/mysql/cmake_install.cmake",
+		"C:/AzerothCore/build/deps/zlib/cmake_install.cmake",
+		"C:/AzerothCore/build/deps/g3dlite/cmake_install.cmake",
+		"C:/AzerothCore/build/deps/recastnavigation/cmake_install.cmake",
+		"C:/AzerothCore/build/deps/recastnavigation/Detour/cmake_install.cmake",
+		"C:/AzerothCore/build/deps/recastnavigation/Recast/cmake_install.cmake",
+		"C:/AzerothCore/build/deps/readline/cmake_install.cmake",
+		"C:/AzerothCore/build/deps/gsoap/cmake_install.cmake",
+		"C:/AzerothCore/build/deps/gperftools/cmake_install.cmake",
+		"C:/AzerothCore/build/deps/libsidecar/cmake_install.cmake",
+		"C:/AzerothCore/build/src/common/cmake_install.cmake",
+		"C:/AzerothCore/build/src/cmake_install.cmake",
+		"C:/AzerothCore/build/src/genrev/cmake_install.cmake",
+		"C:/AzerothCore/build/src/server/cmake_install.cmake",
+		"C:/AzerothCore/build/src/server/apps/cmake_install.cmake",
+		"C:/AzerothCore/build/src/server/database/cmake_install.cmake",
+		"C:/AzerothCore/build/src/server/shared/cmake_install.cmake",
+		"C:/AzerothCore/build/src/server/game/cmake_install.cmake",
+		"C:/AzerothCore/build/src/server/scripts/cmake_install.cmake",
+		"C:/AzerothCore/build/modules/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

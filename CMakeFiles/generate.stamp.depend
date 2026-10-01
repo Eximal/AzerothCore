@@ -1,0 +1,62 @@
+# CMake generation dependency list for this directory.
+C:/AzerothCore/azerothcore/CMakeLists.txt
+C:/AzerothCore/azerothcore/conf/dist/config.cmake
+C:/AzerothCore/azerothcore/deps/acore/cmake-utils/utils.cmake
+C:/AzerothCore/azerothcore/src/cmake/ac_macros.cmake
+C:/AzerothCore/azerothcore/src/cmake/compiler/msvc/settings.cmake
+C:/AzerothCore/azerothcore/src/cmake/genrev.cmake
+C:/AzerothCore/azerothcore/src/cmake/macros/AutoCollect.cmake
+C:/AzerothCore/azerothcore/src/cmake/macros/CheckPlatform.cmake
+C:/AzerothCore/azerothcore/src/cmake/macros/ConfigInstall.cmake
+C:/AzerothCore/azerothcore/src/cmake/macros/ConfigureApplications.cmake
+C:/AzerothCore/azerothcore/src/cmake/macros/ConfigureBaseTargets.cmake
+C:/AzerothCore/azerothcore/src/cmake/macros/ConfigureModules.cmake
+C:/AzerothCore/azerothcore/src/cmake/macros/ConfigureScripts.cmake
+C:/AzerothCore/azerothcore/src/cmake/macros/ConfigureTools.cmake
+C:/AzerothCore/azerothcore/src/cmake/macros/EnsureVersion.cmake
+C:/AzerothCore/azerothcore/src/cmake/macros/FindGit.cmake
+C:/AzerothCore/azerothcore/src/cmake/macros/FindMySQL.cmake
+C:/AzerothCore/azerothcore/src/cmake/macros/FindPCHSupport.cmake
+C:/AzerothCore/azerothcore/src/cmake/macros/GroupSources.cmake
+C:/AzerothCore/azerothcore/src/cmake/platform/after_platform.cmake
+C:/AzerothCore/azerothcore/src/cmake/platform/settings.cmake
+C:/AzerothCore/azerothcore/src/cmake/platform/win/settings.cmake
+C:/AzerothCore/azerothcore/src/cmake/showoptions.cmake
+C:/AzerothCore/build/CMakeFiles/4.4.3/CMakeCCompiler.cmake
+C:/AzerothCore/build/CMakeFiles/4.4.3/CMakeCXXCompiler.cmake
+C:/AzerothCore/build/CMakeFiles/4.4.3/CMakeRCCompiler.cmake
+C:/AzerothCore/build/CMakeFiles/4.4.3/CMakeSystem.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCInformation.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCXXInformation.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCommonLanguageInclude.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeGenericSystem.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeInitializeConfigs.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeLanguageInformation.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeRCInformation.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeSystemSpecificInformation.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeSystemSpecificInitialize.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CheckCXXSourceRuns.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CheckIncludeFiles.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Compiler/CMakeCommonCompilerMacros.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Compiler/MSVC-C.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Compiler/MSVC-CXX.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Compiler/MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/FindPackageHandleStandardArgs.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/FindPackageMessage.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeCLinkerInformation.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeCXXLinkerInformation.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeCommonLinkerInformation.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckCommon.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckSourceRuns.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Linker/MSVC-C.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Linker/MSVC-CXX.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Linker/MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-MSVC-C.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-MSVC-CXX.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-Initialize.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC-C.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC-CXX.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/WindowsPaths.cmake

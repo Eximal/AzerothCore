@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\AzerothCore\build\CMakeFiles\fd41f1ce0992e15875ad3a43c6e17507\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{EDA83DD0-FE37-3630-BA2E-0DC30F040916}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

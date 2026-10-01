@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\AzerothCore\build\src\server\apps\CMakeFiles\authserver.dir\cmake_pch.cxx">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\server\apps\authserver\Main.cpp">
+      <Filter>authserver</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\server\apps\authserver\Authentication\AuthCodes.cpp">
+      <Filter>authserver\Authentication</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\server\apps\authserver\Server\AuthSession.cpp">
+      <Filter>authserver\Server</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Debugging\WheatyExceptionReport.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\apps\authserver\resource.h">
+      <Filter>authserver</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\apps\authserver\Authentication\AuthCodes.h">
+      <Filter>authserver\Authentication</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\apps\authserver\Server\AuthSession.h">
+      <Filter>authserver\Server</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\server\apps\authserver\Server\AuthSocketMgr.h">
+      <Filter>authserver\Server</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Debugging\WheatyExceptionReport.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\build\src\server\apps\CMakeFiles\authserver.dir\Debug\cmake_pch.hxx">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\build\src\server\apps\CMakeFiles\authserver.dir\Release\cmake_pch.hxx">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\build\src\server\apps\CMakeFiles\authserver.dir\MinSizeRel\cmake_pch.hxx">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\build\src\server\apps\CMakeFiles\authserver.dir\RelWithDebInfo\cmake_pch.hxx">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\AzerothCore\azerothcore\src\server\apps\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="C:\AzerothCore\azerothcore\src\server\apps\authserver\authserver.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{4258AB63-7231-3662-AAE8-F85215F4C60C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Precompile Header File">
+      <UniqueIdentifier>{6DBA79BB-6F2F-3234-BDE3-E5FD1CE3E15E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{49024BE7-C3D8-3F1D-96FA-D11FCC4973D7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="authserver">
+      <UniqueIdentifier>{6AFE09F0-5CDD-3B75-A01A-FE3274961C5B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="authserver\Authentication">
+      <UniqueIdentifier>{A39BE289-BFBA-3240-AC6F-0AF10CE83CE5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="authserver\Server">
+      <UniqueIdentifier>{6571D152-1058-3DA6-92B4-EE2F48CDEE54}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

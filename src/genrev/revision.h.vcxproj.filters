@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\AzerothCore\build\CMakeFiles\64c77505c4cfaa46538b33be69e977e9\revision.h.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\AzerothCore\azerothcore\src\genrev\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\AzerothCore\build\src\genrev\CMakeFiles\revision.h">
+      <Filter>Header Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{EDA83DD0-FE37-3630-BA2E-0DC30F040916}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{4258AB63-7231-3662-AAE8-F85215F4C60C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

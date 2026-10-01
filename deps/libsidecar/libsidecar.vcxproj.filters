@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\AzerothCore\azerothcore\deps\libsidecar\stub\battleground-api.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\AzerothCore\azerothcore\deps\libsidecar\stub\events-group.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\AzerothCore\azerothcore\deps\libsidecar\stub\events-guild.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\AzerothCore\azerothcore\deps\libsidecar\stub\events-servers-registry.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\AzerothCore\azerothcore\deps\libsidecar\stub\libsidecar.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\AzerothCore\azerothcore\deps\libsidecar\stub\monitoring.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\AzerothCore\azerothcore\deps\libsidecar\stub\player-interactions-api.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\AzerothCore\azerothcore\deps\libsidecar\stub\player-items-api.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\AzerothCore\azerothcore\deps\libsidecar\stub\player-money-api.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\AzerothCore\azerothcore\deps\libsidecar\stub\battleground-api.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\deps\libsidecar\stub\events-group.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\deps\libsidecar\stub\events-guild.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\deps\libsidecar\stub\events-servers-registry.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\deps\libsidecar\stub\libsidecar.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\deps\libsidecar\stub\monitoring.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\deps\libsidecar\stub\player-interactions-api.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\deps\libsidecar\stub\player-items-api.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\deps\libsidecar\stub\player-money-api.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\AzerothCore\azerothcore\deps\libsidecar\stub\tc9_version.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\AzerothCore\azerothcore\deps\libsidecar\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{4258AB63-7231-3662-AAE8-F85215F4C60C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{49024BE7-C3D8-3F1D-96FA-D11FCC4973D7}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

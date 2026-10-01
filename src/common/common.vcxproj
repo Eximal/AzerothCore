@@ -1,0 +1,832 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{82ECB0F8-EE73-39D2-92E1-2C388AE6593E}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>common</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\AzerothCore\build\src\common\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">common.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">common</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\AzerothCore\build\src\common\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">common.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">common</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\AzerothCore\build\src\common\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">common.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">common</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\AzerothCore\build\src\common\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">common.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">common</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\AzerothCore\build\src\common;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Program Files (x86)/OpenSSL-Win64/include" /bigobj /utf-8 /w34100 /w34101 /w34189 /w34389</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4351;4091;4996;4985;4244;4267;4619;4512</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>C:/AzerothCore/build/src/common/common.dir/Debug//cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatSpecificWarningsAsErrors>4263;4264</TreatSpecificWarningsAsErrors>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <UseStandardPreprocessor>true</UseStandardPreprocessor>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;_CONF_DIR="C:/Program Files/AzerothCore";ENABLE_VMAP_CHECKS;AC_BUILD_TYPE="Debug";AC_BUILD_HAS_DEBUG_INFO=1;_WIN64;_CRT_SECURE_CPP_OVERLOAD_STANDARD_NAMES;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;__STDC_LIMIT_MACROS;NOMINMAX;BOOST_DATE_TIME_NO_LIB;BOOST_REGEX_NO_LIB;BOOST_CHRONO_NO_LIB;BOOST_SERIALIZATION_NO_LIB;BOOST_CONFIG_SUPPRESS_OUTDATED_MESSAGE;BOOST_ASIO_NO_DEPRECATED;BOOST_SYSTEM_USE_UTF8;BOOST_BIND_NO_PLACEHOLDERS;SFMT_MEXP=19937;HAVE_SSE2;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;_CONF_DIR=\"C:/Program Files/AzerothCore\";ENABLE_VMAP_CHECKS;AC_BUILD_TYPE=\"Debug\";AC_BUILD_HAS_DEBUG_INFO=1;_WIN64;_CRT_SECURE_CPP_OVERLOAD_STANDARD_NAMES;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;__STDC_LIMIT_MACROS;NOMINMAX;BOOST_DATE_TIME_NO_LIB;BOOST_REGEX_NO_LIB;BOOST_CHRONO_NO_LIB;BOOST_SERIALIZATION_NO_LIB;BOOST_CONFIG_SUPPRESS_OUTDATED_MESSAGE;BOOST_ASIO_NO_DEPRECATED;BOOST_SYSTEM_USE_UTF8;BOOST_BIND_NO_PLACEHOLDERS;SFMT_MEXP=19937;HAVE_SSE2;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\AzerothCore\build\src\common;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;C:\Program Files (x86)\OpenSSL-Win64\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\AzerothCore\build\src\common;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;C:\Program Files (x86)\OpenSSL-Win64\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\AzerothCore\build\src\common;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Program Files (x86)/OpenSSL-Win64/include" /utf-8 /w34100 /w34101 /w34189 /w34389</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DisableSpecificWarnings>4351;4091;4996;4985;4244;4267;4619;4512</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>C:/AzerothCore/build/src/common/common.dir/Release//cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatSpecificWarningsAsErrors>4263;4264</TreatSpecificWarningsAsErrors>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <UseStandardPreprocessor>true</UseStandardPreprocessor>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CONF_DIR="C:/Program Files/AzerothCore";ENABLE_VMAP_CHECKS;AC_BUILD_TYPE="Release";AC_BUILD_HAS_DEBUG_INFO=0;_WIN64;_CRT_SECURE_CPP_OVERLOAD_STANDARD_NAMES;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;__STDC_LIMIT_MACROS;NOMINMAX;BOOST_DATE_TIME_NO_LIB;BOOST_REGEX_NO_LIB;BOOST_CHRONO_NO_LIB;BOOST_SERIALIZATION_NO_LIB;BOOST_CONFIG_SUPPRESS_OUTDATED_MESSAGE;BOOST_ASIO_NO_DEPRECATED;BOOST_SYSTEM_USE_UTF8;BOOST_BIND_NO_PLACEHOLDERS;SFMT_MEXP=19937;HAVE_SSE2;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CONF_DIR=\"C:/Program Files/AzerothCore\";ENABLE_VMAP_CHECKS;AC_BUILD_TYPE=\"Release\";AC_BUILD_HAS_DEBUG_INFO=0;_WIN64;_CRT_SECURE_CPP_OVERLOAD_STANDARD_NAMES;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;__STDC_LIMIT_MACROS;NOMINMAX;BOOST_DATE_TIME_NO_LIB;BOOST_REGEX_NO_LIB;BOOST_CHRONO_NO_LIB;BOOST_SERIALIZATION_NO_LIB;BOOST_CONFIG_SUPPRESS_OUTDATED_MESSAGE;BOOST_ASIO_NO_DEPRECATED;BOOST_SYSTEM_USE_UTF8;BOOST_BIND_NO_PLACEHOLDERS;SFMT_MEXP=19937;HAVE_SSE2;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\AzerothCore\build\src\common;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;C:\Program Files (x86)\OpenSSL-Win64\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\AzerothCore\build\src\common;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;C:\Program Files (x86)\OpenSSL-Win64\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\AzerothCore\build\src\common;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Program Files (x86)/OpenSSL-Win64/include" /utf-8 /w34100 /w34101 /w34189 /w34389</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DisableSpecificWarnings>4351;4091;4996;4985;4244;4267;4619;4512</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>C:/AzerothCore/build/src/common/common.dir/MinSizeRel//cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatSpecificWarningsAsErrors>4263;4264</TreatSpecificWarningsAsErrors>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <UseStandardPreprocessor>true</UseStandardPreprocessor>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CONF_DIR="C:/Program Files/AzerothCore";ENABLE_VMAP_CHECKS;AC_BUILD_TYPE="MinSizeRel";AC_BUILD_HAS_DEBUG_INFO=0;_WIN64;_CRT_SECURE_CPP_OVERLOAD_STANDARD_NAMES;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;__STDC_LIMIT_MACROS;NOMINMAX;BOOST_DATE_TIME_NO_LIB;BOOST_REGEX_NO_LIB;BOOST_CHRONO_NO_LIB;BOOST_SERIALIZATION_NO_LIB;BOOST_CONFIG_SUPPRESS_OUTDATED_MESSAGE;BOOST_ASIO_NO_DEPRECATED;BOOST_SYSTEM_USE_UTF8;BOOST_BIND_NO_PLACEHOLDERS;SFMT_MEXP=19937;HAVE_SSE2;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CONF_DIR=\"C:/Program Files/AzerothCore\";ENABLE_VMAP_CHECKS;AC_BUILD_TYPE=\"MinSizeRel\";AC_BUILD_HAS_DEBUG_INFO=0;_WIN64;_CRT_SECURE_CPP_OVERLOAD_STANDARD_NAMES;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;__STDC_LIMIT_MACROS;NOMINMAX;BOOST_DATE_TIME_NO_LIB;BOOST_REGEX_NO_LIB;BOOST_CHRONO_NO_LIB;BOOST_SERIALIZATION_NO_LIB;BOOST_CONFIG_SUPPRESS_OUTDATED_MESSAGE;BOOST_ASIO_NO_DEPRECATED;BOOST_SYSTEM_USE_UTF8;BOOST_BIND_NO_PLACEHOLDERS;SFMT_MEXP=19937;HAVE_SSE2;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\AzerothCore\build\src\common;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;C:\Program Files (x86)\OpenSSL-Win64\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\AzerothCore\build\src\common;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;C:\Program Files (x86)\OpenSSL-Win64\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\AzerothCore\build\src\common;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Program Files (x86)/OpenSSL-Win64/include" /utf-8 /w34100 /w34101 /w34189 /w34389</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4351;4091;4996;4985;4244;4267;4619;4512</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>C:/AzerothCore/build/src/common/common.dir/RelWithDebInfo//cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatSpecificWarningsAsErrors>4263;4264</TreatSpecificWarningsAsErrors>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <UseStandardPreprocessor>true</UseStandardPreprocessor>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CONF_DIR="C:/Program Files/AzerothCore";ENABLE_VMAP_CHECKS;AC_BUILD_TYPE="RelWithDebInfo";AC_BUILD_HAS_DEBUG_INFO=1;_WIN64;_CRT_SECURE_CPP_OVERLOAD_STANDARD_NAMES;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;__STDC_LIMIT_MACROS;NOMINMAX;BOOST_DATE_TIME_NO_LIB;BOOST_REGEX_NO_LIB;BOOST_CHRONO_NO_LIB;BOOST_SERIALIZATION_NO_LIB;BOOST_CONFIG_SUPPRESS_OUTDATED_MESSAGE;BOOST_ASIO_NO_DEPRECATED;BOOST_SYSTEM_USE_UTF8;BOOST_BIND_NO_PLACEHOLDERS;SFMT_MEXP=19937;HAVE_SSE2;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CONF_DIR=\"C:/Program Files/AzerothCore\";ENABLE_VMAP_CHECKS;AC_BUILD_TYPE=\"RelWithDebInfo\";AC_BUILD_HAS_DEBUG_INFO=1;_WIN64;_CRT_SECURE_CPP_OVERLOAD_STANDARD_NAMES;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;__STDC_LIMIT_MACROS;NOMINMAX;BOOST_DATE_TIME_NO_LIB;BOOST_REGEX_NO_LIB;BOOST_CHRONO_NO_LIB;BOOST_SERIALIZATION_NO_LIB;BOOST_CONFIG_SUPPRESS_OUTDATED_MESSAGE;BOOST_ASIO_NO_DEPRECATED;BOOST_SYSTEM_USE_UTF8;BOOST_BIND_NO_PLACEHOLDERS;SFMT_MEXP=19937;HAVE_SSE2;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\AzerothCore\build\src\common;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;C:\Program Files (x86)\OpenSSL-Win64\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\AzerothCore\build;C:\AzerothCore\azerothcore\src\common;C:\AzerothCore\azerothcore\src\common\Asio;C:\AzerothCore\azerothcore\src\common\Collision;C:\AzerothCore\azerothcore\src\common\Collision\Management;C:\AzerothCore\azerothcore\src\common\Collision\Maps;C:\AzerothCore\azerothcore\src\common\Collision\Models;C:\AzerothCore\azerothcore\src\common\Configuration;C:\AzerothCore\azerothcore\src\common\Cryptography;C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication;C:\AzerothCore\azerothcore\src\common\DataStores;C:\AzerothCore\azerothcore\src\common\Debugging;C:\AzerothCore\azerothcore\src\common\Dynamic;C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference;C:\AzerothCore\azerothcore\src\common\Encoding;C:\AzerothCore\azerothcore\src\common\IPLocation;C:\AzerothCore\azerothcore\src\common\Logging;C:\AzerothCore\azerothcore\src\common\Metric;C:\AzerothCore\azerothcore\src\common\Navigation;C:\AzerothCore\azerothcore\src\common\Platform;C:\AzerothCore\azerothcore\src\common\Threading;C:\AzerothCore\azerothcore\src\common\Utilities;C:\AzerothCore\build\src\common;C:\local\boost_1_81_0;C:\AzerothCore\azerothcore\deps\argon2;C:\AzerothCore\azerothcore\deps\SFMT;C:\AzerothCore\azerothcore\deps\utf8cpp;C:\AzerothCore\azerothcore\deps\fmt\include;C:\AzerothCore\azerothcore\deps\g3dlite\include;C:\AzerothCore\azerothcore\deps\zlib;C:\AzerothCore\azerothcore\deps\recastnavigation\Detour\Include;C:\Program Files (x86)\OpenSSL-Win64\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\AzerothCore\azerothcore\src\common\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/AzerothCore/azerothcore/src/common/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/AzerothCore/azerothcore -BC:/AzerothCore/build --check-stamp-file C:/AzerothCore/build/src/common/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\AzerothCore\build\src\common\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/AzerothCore/azerothcore/src/common/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/AzerothCore/azerothcore -BC:/AzerothCore/build --check-stamp-file C:/AzerothCore/build/src/common/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\AzerothCore\build\src\common\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/AzerothCore/azerothcore/src/common/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/AzerothCore/azerothcore -BC:/AzerothCore/build --check-stamp-file C:/AzerothCore/build/src/common/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\AzerothCore\build\src\common\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/AzerothCore/azerothcore/src/common/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/AzerothCore/azerothcore -BC:/AzerothCore/build --check-stamp-file C:/AzerothCore/build/src/common/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\AzerothCore\build\src\common\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="C:\AzerothCore\build\src\common\CMakeFiles\common.dir\cmake_pch.cxx">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/common.dir/Debug//cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/common.dir/Release//cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/common.dir/MinSizeRel//cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/common.dir/RelWithDebInfo//cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Banner.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Banner.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Common.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Common.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\CompilerDefs.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Define.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\GitRevision.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\GitRevision.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Asio\AsioHacksFwd.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Asio\IoContext.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Asio\IpAddress.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Asio\IpNetwork.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Asio\Resolver.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Asio\SteadyTimer.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Asio\Strand.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Collision\BoundingIntervalHierarchy.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Collision\BoundingIntervalHierarchy.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Collision\BoundingIntervalHierarchyWrapper.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Collision\DynamicTree.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Collision\DynamicTree.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Collision\RegularGrid.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Collision\VMapDefinitions.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Collision\VMapTools.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Collision\Management\IVMapMgr.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Collision\Management\MMapMgr.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Collision\Management\MMapMgr.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Collision\Management\VMapFactory.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Collision\Management\VMapFactory.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Collision\Management\VMapMgr2.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Collision\Management\VMapMgr2.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Collision\Management\WorldModelStore.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Collision\Management\WorldModelStore.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Collision\Maps\MapDefines.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Collision\Maps\MapTree.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Collision\Maps\MapTree.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Collision\Maps\TileAssembler.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Collision\Maps\TileAssembler.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Collision\Models\GameObjectModel.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Collision\Models\GameObjectModel.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Collision\Models\ModelIgnoreFlags.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Collision\Models\ModelInstance.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Collision\Models\ModelInstance.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Collision\Models\WorldModel.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Collision\Models\WorldModel.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Configuration\BuiltInConfig.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Configuration\BuiltInConfig.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Configuration\Config.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Configuration\Config.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Configuration\ConfigValueCache.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Cryptography\AES.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Cryptography\AES.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Cryptography\ARC4.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Cryptography\ARC4.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Cryptography\Argon2.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Cryptography\Argon2.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Cryptography\BigNumber.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Cryptography\BigNumber.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Cryptography\CryptoConstants.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Cryptography\CryptoGenerics.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Cryptography\CryptoHash.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Cryptography\CryptoRandom.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Cryptography\CryptoRandom.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Cryptography\HMAC.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Cryptography\OpenSSLCrypto.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Cryptography\OpenSSLCrypto.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Cryptography\SessionKeyGenerator.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Cryptography\TOTP.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Cryptography\TOTP.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication\AuthCrypt.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication\AuthCrypt.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication\AuthDefines.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication\SRP6.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Cryptography\Authentication\SRP6.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\DataStores\DBCFileLoader.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\DataStores\DBCFileLoader.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Dynamic\FactoryHolder.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedList.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Dynamic\ObjectRegistry.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Dynamic\TypeContainer.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Dynamic\TypeContainerFunctions.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Dynamic\TypeContainerFunctionsPtr.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Dynamic\TypeContainerVisitor.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Dynamic\TypeList.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference\RefMgr.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Dynamic\LinkedReference\Reference.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Encoding\Base32.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Encoding\Base32.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Encoding\Base64.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Encoding\Base64.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Encoding\BaseEncoding.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\IPLocation\IPLocation.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\IPLocation\IPLocation.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Logging\Appender.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Logging\Appender.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Logging\AppenderConsole.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Logging\AppenderConsole.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Logging\AppenderFile.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Logging\AppenderFile.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Logging\Log.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Logging\Log.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Logging\LogCommon.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Logging\LogMessage.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Logging\LogMessage.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Logging\LogOperation.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Logging\LogOperation.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Logging\Logger.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Logging\Logger.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Logging\enuminfo_AppenderConsole.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Logging\enuminfo_LogCommon.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Metric\Metric.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Metric\Metric.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Navigation\DetourExtended.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Navigation\DetourExtended.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Threading\LockedQueue.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Threading\MPSCQueue.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Threading\PCQueue.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Threading\PolicyLock.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Threading\ProcessPriority.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Threading\ProcessPriority.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Threading\Threading.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Threading\Threading.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Threading\ThreadingModel.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\AhoCorasick.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\AsyncCallbackProcessor.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\ByteConverter.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\CircularBuffer.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\Containers.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\DataMap.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\Duration.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\EnumFlag.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\EventEmitter.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Utilities\EventMap.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\EventMap.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Utilities\EventProcessor.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\EventProcessor.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\Geometry.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\IteratorPair.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\MathUtil.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\MessageBuffer.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\Optional.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\Physics.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Utilities\Random.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\Random.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Utilities\SFMTRand.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\SFMTRand.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\SignalHandler.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\SmartEnum.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Utilities\StartProcess.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\StartProcess.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\StringConvert.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Utilities\StringFormat.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\StringFormat.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Utilities\Systemd.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\Systemd.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Utilities\TaskScheduler.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\TaskScheduler.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Utilities\Timer.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\Timer.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Utilities\Tokenize.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\Tokenize.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\Tuples.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\TypeList.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\Types.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Utilities\Util.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\Util.h" />
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Utilities\advstd.h" />
+    <ClCompile Include="C:\AzerothCore\azerothcore\src\common\Debugging\Errors.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/AzerothCore/build/src/common/CMakeFiles/common.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ClInclude Include="C:\AzerothCore\azerothcore\src\common\Debugging\Errors.h" />
+    <ClInclude Include="C:\AzerothCore\build\src\common\CMakeFiles\common.dir\Debug\cmake_pch.hxx" />
+    <ClInclude Include="C:\AzerothCore\build\src\common\CMakeFiles\common.dir\Release\cmake_pch.hxx" />
+    <ClInclude Include="C:\AzerothCore\build\src\common\CMakeFiles\common.dir\MinSizeRel\cmake_pch.hxx" />
+    <ClInclude Include="C:\AzerothCore\build\src\common\CMakeFiles\common.dir\RelWithDebInfo\cmake_pch.hxx" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\AzerothCore\build\ZERO_CHECK.vcxproj">
+      <Project>{0AB04E30-9EF8-3791-A6EB-4D4C79DC66C4}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\deps\recastnavigation\Detour\Detour.vcxproj">
+      <Project>{2110CFFB-1F27-390B-A5C5-BFFA8561B838}</Project>
+      <Name>Detour</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\deps\argon2\argon2.vcxproj">
+      <Project>{CD03C03E-D1D0-317F-AD22-F9AFC7DFAD3C}</Project>
+      <Name>argon2</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\deps\fmt\fmt.vcxproj">
+      <Project>{8CADC964-3CEB-35EC-8582-6433AFF2BD81}</Project>
+      <Name>fmt</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\deps\g3dlite\g3dlib.vcxproj">
+      <Project>{8E8EA2F7-EF13-3405-81FD-2D80259C1C2D}</Project>
+      <Name>g3dlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\deps\SFMT\sfmt.vcxproj">
+      <Project>{A12CC7BE-A8BE-326A-A3A2-05F056976A8F}</Project>
+      <Name>sfmt</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\AzerothCore\build\deps\zlib\zlib.vcxproj">
+      <Project>{14A2558B-042D-30F2-B670-8E0285172ABD}</Project>
+      <Name>zlib</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,6 @@
+# CMake generation dependency list for this directory.
+C:/AzerothCore/azerothcore/deps/boost/CMakeLists.txt
+C:/Program Files/CMake/share/cmake-4.4/Modules/CheckCXXSourceCompiles.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/FindBoost.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/FindPackageHandleStandardArgs.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/FindPackageMessage.cmake
